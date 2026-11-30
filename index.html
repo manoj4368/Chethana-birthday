@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170b24">
+  <title>Chethana — A World Created Just for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Chethana's birthday world">♡ <span>Chethana's World</span></a>
+    <div class="top-actions">
+      <button id="musicToggle" class="icon-btn" title="Toggle music" aria-label="Toggle music">♫</button>
+      <button id="soundToggle" class="icon-btn" title="Toggle sound effects" aria-label="Toggle sound effects">♪</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="entry" class="screen active entry-screen">
+      <div class="entry-card glass">
+        <div class="lock-heart">♥<i>✦</i></div>
+        <p class="eyebrow">A little secret, just for you</p>
+        <h1>Hey, Potti <em>♡</em></h1>
+        <p class="lead">Someone who loves seeing you smile has prepared something magical for you.</p>
+        <label class="sr-only" for="password">Secret password</label>
+        <input id="password" type="password" placeholder="Enter your secret word" autocomplete="off">
+        <button id="unlockBtn" class="gold-btn">Unlock your world <span>✧</span></button>
+        <p id="passwordHint" class="hint" aria-live="polite">A tiny clue: four special letters.</p>
+        <div class="tiny-note">Made with love by Manoj</div>
+      </div>
+    </section>
+
+    <section id="adventure" class="screen adventure-screen">
+      <div class="progress-wrap">
+        <div class="progress-meta"><span id="chapterCount">CHAPTER 1 OF 17</span><span id="progressPercent">6%</span></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+      </div>
+      <div class="chapter-shell">
+        <div class="chapter-kicker" id="chapterKicker">A CELEBRATION BEGINS</div>
+        <h2 id="chapterTitle">Happy Birthday, my 11:11</h2>
+        <p id="chapterSubtitle" class="chapter-subtitle">The stars have been waiting for you, Chethana.</p>
+        <div id="chapterContent" class="chapter-content"></div>
+        <nav class="chapter-nav" aria-label="Birthday chapter navigation">
+          <button id="prevBtn" class="nav-btn secondary">← Previous</button>
+          <span id="chapterDots" class="chapter-dots" aria-hidden="true"></span>
+          <button id="nextBtn" class="nav-btn">Next chapter →</button>
+        </nav>
+      </div>
+      <footer class="footer-note">A little universe created by <strong>Manoj</strong> for <strong>Chethana</strong> ♡</footer>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="closeLightbox" class="close-btn" aria-label="Close photo">×</button>
+    <button id="prevPhoto" class="photo-arrow prev" aria-label="Previous photo">‹</button>
+    <img id="lightboxImage" alt="Selected memory">
+    <button id="nextPhoto" class="photo-arrow next" aria-label="Next photo">›</button>
+    <p id="lightboxCaption"></p>
+  </div>
+  <input id="photoInput" type="file" accept="image/*" multiple hidden>
+  <input id="giftPhotoInput" type="file" accept="image/*" hidden>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
