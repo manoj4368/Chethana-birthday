@@ -59,3 +59,16 @@ Password: `ELIKI` (case-insensitive).
 - The cake cut is an animated 3D wedge separation, not a physically simulated knife slicing soft cake.
 - Three.js and the Google Fonts are loaded from public CDNs, so an internet connection is needed for those assets.
 - Browsers can limit WebGL or audio on older/low-memory phones; the page includes a simple cake fallback if WebGL is unavailable.
+
+
+## Sharing photos with Chethana
+
+The **Add photos** button is private to the browser/device that selects the photos; it does not upload them to the website. To make photos visible to Chethana too, place the chosen image files in a `photos` folder in the project and reference those files in the gallery code before publishing. Then upload the updated project files and the `photos` folder to the same GitHub repository. Anyone with the public website link may be able to view those photos, so only include pictures you are comfortable sharing.
+
+## Mobile letter layout fix
+
+The letter and envelope are arranged in a centred vertical layout on narrow screens.
+
+
+## Shared photos included
+Three photos supplied by Manoj are included in the project root and are loaded automatically in the gallery. Gift Two starts with the second photo. The photos retain their original proportions in the gallery and lightbox so faces and bodies are not cropped. To replace them, replace `memory-1.jpg`, `memory-2.jpg`, and `memory-3.jpg` in the repository root with your own images using the same filenames, then publish the updated files.
